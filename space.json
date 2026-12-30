@@ -1,0 +1,8 @@
+{
+  "description": "新闻空间：多源头条聚合、百度与头条热榜、收藏，打开自动刷新。",
+  "entry": "client/dist/index.html",
+  "name": "News",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "daily-news-hub"
+}
